@@ -1,0 +1,22 @@
+h1{
+    width: auto;
+    height: 45px;
+    background-color: rgb(4, 4, 78); 
+    color: white;
+}
+h2{
+    text-align: left;
+}
+table{
+    width: 100%;
+}
+tr th{
+    background-color: rgba(39, 158, 201, 0.212);
+}
+h3{
+    width:auto;
+    height: 30px;
+    color: white;
+    text-align: center;
+    background-color: rgb(4, 4, 78);
+}
